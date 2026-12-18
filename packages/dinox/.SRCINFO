@@ -1,7 +1,7 @@
 pkgbase = dinox
 	pkgdesc = Modern XMPP Chat Client with Video Calls, Voice Messages & OMEMO 1 + 2 Encryption & API Botmother and AI API DTMF MQTT Support
 	pkgver = 2.2.1
-	pkgrel = 1.1
+	pkgrel = 1
 	url = https://git.dinox.im/dinoxim/dinox
 	arch = x86_64
 	license = GPL-3.0-only
@@ -22,7 +22,6 @@ pkgbase = dinox
 	depends = gpgme
 	depends = libgee
 	depends = libgcrypt
-	depends = libomemo-c
 	depends = libsoup3
 	depends = sqlcipher
 	depends = libsecret
