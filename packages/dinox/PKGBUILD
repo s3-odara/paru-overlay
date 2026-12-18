@@ -1,7 +1,7 @@
 # Maintainer: nerdyslacker <karyan40024@gmail.com>
 pkgname=dinox
 pkgver=2.2.1
-pkgrel=1.1
+pkgrel=1
 pkgdesc="Modern XMPP Chat Client with Video Calls, Voice Messages & OMEMO 1 + 2 Encryption & API Botmother and AI API DTMF MQTT Support"
 url="https://git.dinox.im/dinoxim/dinox"
 arch=('x86_64')
@@ -15,7 +15,6 @@ depends=(
     gpgme
     libgee
     libgcrypt
-    libomemo-c
     libsoup3
     sqlcipher
     libsecret
@@ -46,7 +45,7 @@ depends=(
     libva
     libheif
     webp-pixbuf-loader
-    tor
+    tor    
 )
 
 makedepends=(
